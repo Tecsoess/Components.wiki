@@ -1,41 +1,25 @@
-## [EBOOK ORIGINAL](https://docs.google.com/spreadsheets/d/1Nbzja7zC8V90erXDl67irWyKUDWghHlloZbpahtUFJo/edit#gid=489800605)
+## [EBOOK ORIGINAL](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2626935794100582&sa=D&sntz=1&usg=AOvVaw2xKjbsalQmky8XD5EmGSHk)
 
 ![]()
 
 
-[EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F454483518576560&sa=D&sntz=1&usg=AFQjCNFkxTsCzHtFrEmB40rTlO6jQwTOyw)     [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F464414187599888&sa=D&sntz=1&usg=AFQjCNEGLsGioU1qPMSutjAg6OG0OpFdEA)      [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1767656766701626&sa=D&sntz=1&usg=AFQjCNGdKpnf2yyociMi0hTAyOFtKOSXMA)
 
- >###  1. Installing Powerful Tools for Your Project
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2162332274074036&sa=D&sntz=1&usg=AFQjCNE0JpLsznl6vx8egBH-jHjIlEOozw) | [VIDEO](https://www.youtube.com/results?search_query=Installing+Powerful+Tools+for+Your+Project+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-
+ >###  1. What is Polymer?
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=What+is+Polymer%3F+%2B+REACT) | [DOC](https://www.google.com/search?q=What+is+Polymer%3F+%2B+REACT&sxsrf=ALiCzsa5jBSCGYcYnH9Ud0-8nG1TcUKsZQ%3A1652811201149&ei=weWDYu7bCJaYwbkPjJOOqAI&ved=0ahUKEwiuwJnEkef3AhUWTDABHYyJAyUQ4dUDCA4&uact=5&oq=What+is+Polymer%3F+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAMyBggAEBYQHjIGCAAQFhAeMggIABAWEAoQHjIGCAAQFhAeMgYIABAWEB4yCAgAEBYQChAeMgYIABAWEB4yBggAEBYQHkoECEEYAEoECEYYAFAAWABgiARoAHABeACAAXCIAXCSAQMwLjGYAQCgAQKgAQHAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
 
- >###  2. Create Your First React Element
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1192315014491585&sa=D&sntz=1&usg=AFQjCNFJ-0mpYZn8txdXzsWMzfamJ7Mepg) | [VIDEO](https://www.youtube.com/results?search_query=Create+Your+First+React+Element+%2B+react) | [DOC](https://es.reactjs.org/docs/dom-elements.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  3. Create Your First React Component
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F666368860434067&sa=D&sntz=1&usg=AFQjCNHd0mRtkdoX-7NagX1EJp6LBNDe6g) | [VIDEO](https://es.reactjs.org/docs/components-and-props.html) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  4. Make Your React Components Reactive
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F500900703966474&sa=D&sntz=1&usg=AFQjCNGTUYNMpwr55KHOmpDR5ahMZWlzRA) | [VIDEO](https://www.youtube.com/results?search_query=+React+Component+reactive+%2B+react) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  5. Use Your React Components with Another Library
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F543782723136392&sa=D&sntz=1&usg=AFQjCNFOC4ypMqx0olYvj1E4a0ksUDAnGA) | [VIDEO](https://www.youtube.com/results?search_query=Components+with+Another+Library+%2B+react) | [DOC](https://reactjs.org/docs/integrating-with-other-libraries.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  6. Update Your React Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F457236204975762&sa=D&sntz=1&usg=AFQjCNGoChMQl23hRQzEPeQKTL3I9SXb3g) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  7. Build Complex React Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2412496265679490&sa=D&sntz=1&usg=AFQjCNEIBoAXWlSM_O5T2Pnev358U4LXlA) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  8. Test Your React Application with Jest
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://es.reactjs.org/docs/testing.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  9. Supercharge Your React Architecture with Flux
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2163007813994366&sa=D&sntz=1&usg=AFQjCNGU4HQoBWQoV2IyOQ_Jzsl8OOF1mw) | [VIDEO](https://www.youtube.com/results?search_query=Supercharge+Your+React+Architecture+with+Flux) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  10. Prepare Your React Application for Painless Maintenance with Flux
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://reactjs.org/blog/2014/05/06/flux.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  2. Installing and configuring Polymer
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Installing+and+configuring+Polymer+%2B+REACT+) | [DOC](https://www.google.com/search?q=Installing+and+configuring+Polymer+%2B+REACT+&sxsrf=ALiCzsbqtZLLWHazfHo2fxRIFJD-p0PRkw%3A1652811109382&ei=ZeWDYoj8Fv6UwbkPjs2OgAg&ved=0ahUKEwjIwriYkef3AhV-SjABHY6mA4AQ4dUDCA4&uact=5&oq=Installing+and+configuring+Polymer+%2B+REACT+&gs_lcp=Cgdnd3Mtd2l6EAMyBQghEKABMgUIIRCgAToHCAAQRxCwA0oECEEYAEoECEYYAFDiCVjiCWClD2gBcAF4AIABoAGIAaABkgEDMC4xmAEAoAECoAEByAEIwAEB&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
 
+ >###  3. Architecture of PolymerJS
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Architecture+of+PolymerJS+%2B+REACT) | [DOC](https://www.google.com/search?q=Architecture+of+PolymerJS+%2B+REACT&sxsrf=ALiCzsZ2z8wyMRCKd_32LZGZlSCDvlff3Q%3A1652811187007&ei=suWDYpqBPauqwbkPgMaBoAg&ved=0ahUKEwiaorq9kef3AhUrVTABHQBjAIQQ4dUDCA4&uact=5&oq=Architecture+of+PolymerJS+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EANKBAhBGABKBAhGGABQAFgAYKEGaABwAXgAgAGrAYgBqwGSAQMwLjGYAQCgAQKgAQHAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
+***
 
+ >###  4. Polymer designer tool
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Polymer+designer+tool+%2B+REACT) | [DOC](https://www.google.com/search?q=Polymer+designer+tool+%2B+REACT&sxsrf=ALiCzsYnX5lIfbAJDXtxD75o7Jgig2AkvQ%3A1652811241086&ei=6eWDYsj6BN7ukvQP8P6wuAo&ved=0ahUKEwiIk5_Xkef3AhVet4QIHXA_DKcQ4dUDCA4&uact=5&oq=Polymer+designer+tool+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EANKBAhBGABKBAhGGABQAFgAYNwGaABwAXgAgAGVAYgBlQGSAQMwLjGYAQCgAQKgAQHAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
+***
+
+ >###  5. Yeoman Polymer generator
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Yeoman+Polymer+generator+%2B+REACT) | [DOC](https://www.google.com/search?q=Yeoman+Polymer+generator+%2B+REACT&sxsrf=ALiCzsbzMKbLf8Te1ePskpPDKdAKntGm9Q%3A1652811257350&ei=-eWDYqmNFfeqwbkP0pKtqAU&ved=0ahUKEwjp7f_ekef3AhV3VTABHVJJC1UQ4dUDCA4&uact=5&oq=Yeoman+Polymer+generator+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAMyBQghEKABSgQIQRgASgQIRhgAUABYAGDwB2gAcAF4AIABnAGIAZwBkgEDMC4xmAEAoAECoAEBwAEB&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
+***
