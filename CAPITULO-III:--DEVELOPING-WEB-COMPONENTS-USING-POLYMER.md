@@ -1,41 +1,47 @@
-## [EBOOK ORIGINAL](https://docs.google.com/spreadsheets/d/1Nbzja7zC8V90erXDl67irWyKUDWghHlloZbpahtUFJo/edit#gid=489800605)
+## [EBOOK ORIGINAL](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2626935794100582&sa=D&sntz=1&usg=AOvVaw2xKjbsalQmky8XD5EmGSHk)
 
 ![]()
 
 
-[EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F454483518576560&sa=D&sntz=1&usg=AFQjCNFkxTsCzHtFrEmB40rTlO6jQwTOyw)     [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F464414187599888&sa=D&sntz=1&usg=AFQjCNEGLsGioU1qPMSutjAg6OG0OpFdEA)      [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1767656766701626&sa=D&sntz=1&usg=AFQjCNGdKpnf2yyociMi0hTAyOFtKOSXMA)
 
- >###  1. Installing Powerful Tools for Your Project
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2162332274074036&sa=D&sntz=1&usg=AFQjCNE0JpLsznl6vx8egBH-jHjIlEOozw) | [VIDEO](https://www.youtube.com/results?search_query=Installing+Powerful+Tools+for+Your+Project+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-
+ >###  1. PolymerJS ready event
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=PolymerJS+ready+event+%2B+REACT) | [DOC](https://www.google.com/search?q=Polymer+JS+ready+event+%2B+REACT&sxsrf=ALiCzsYnUH8B9Xro2aMrYuget7vPuuOPAQ%3A1652816559669&ei=r_qDYprEKIyEwbkP_OGkkAs&ved=0ahUKEwja16u_pef3AhUMQjABHfwwCbIQ4dUDCA4&uact=5&oq=Polymer+JS+ready+event+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAM6BwgAEEcQsANKBAhBGABKBAhGGABQ0gVY0gVg6wtoAXABeACAAXCIAXCSAQMwLjGYAQCgAQHIAQjAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
 
- >###  2. Create Your First React Element
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1192315014491585&sa=D&sntz=1&usg=AFQjCNFJ-0mpYZn8txdXzsWMzfamJ7Mepg) | [VIDEO](https://www.youtube.com/results?search_query=Create+Your+First+React+Element+%2B+react) | [DOC](https://es.reactjs.org/docs/dom-elements.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  2. Polymer expressions
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Polymer+expressions+%2B+REACT+) | [DOC](https://www.google.com/search?q=Polymer+expressions+%2B+REACT&sxsrf=ALiCzsagIX8mkRtM29VDC7nl77UzsIUSEQ%3A1652816585347&ei=yfqDYo_1FK-ZwbkPmIy_-AI&ved=0ahUKEwjP_crLpef3AhWvTDABHRjGDy8Q4dUDCA4&oq=Polymer+expressions+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAxKBAhBGABKBAhGGABQAFgAYABoAHABeACAAQCIAQCSAQCYAQA&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  3. Create Your First React Component
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F666368860434067&sa=D&sntz=1&usg=AFQjCNHd0mRtkdoX-7NagX1EJp6LBNDe6g) | [VIDEO](https://es.reactjs.org/docs/components-and-props.html) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  3. Developing Polymer custom elements
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Developing+Polymer+custom+elements+%2B+REACT) | [DOC](https://www.google.com/search?q=Developing+Polymer+custom+elements+%2B+REACT&sxsrf=ALiCzsaWKaDSf5rRkRct20CA0f_9G5B8jw%3A1652816392143&ei=CPqDYpuzCMqswbkPpOG0mAI&ved=0ahUKEwib17rvpOf3AhVKVjABHaQwDSMQ4dUDCA4&uact=5&oq=Developing+Polymer+custom+elements+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EANKBAhBGABKBAhGGABQAFgAYKgGaABwAXgAgAGKAYgBigGSAQMwLjGYAQCgAQKgAQHAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  4. Make Your React Components Reactive
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F500900703966474&sa=D&sntz=1&usg=AFQjCNGTUYNMpwr55KHOmpDR5ahMZWlzRA) | [VIDEO](https://www.youtube.com/results?search_query=+React+Component+reactive+%2B+react) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  4. Developing a sample custom element
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Developing+a+sample+custom+element+%2B+REACT) | [DOC](https://www.google.com/search?q=Developing+a+sample+custom+element+%2B+REACT&sxsrf=ALiCzsZTyo0osxVt7hcfBCRT_hSSEBajYg%3A1652816664080&ei=GPuDYoDMBJTfwbkPts68MA&ved=0ahUKEwiAuJDxpef3AhWUbzABHTYnDwYQ4dUDCA4&oq=Developing+a+sample+custom+element+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAxKBAhBGABKBAhGGABQAFgAYABoAHABeACAAQCIAQCSAQCYAQA&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  5. Use Your React Components with Another Library
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F543782723136392&sa=D&sntz=1&usg=AFQjCNFOC4ypMqx0olYvj1E4a0ksUDAnGA) | [VIDEO](https://www.youtube.com/results?search_query=Components+with+Another+Library+%2B+react) | [DOC](https://reactjs.org/docs/integrating-with-other-libraries.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  5. Extending a custom element
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Extending+a+custom+element+%2B+REACT) | [DOC](https://www.google.com/search?q=Extending+a+custom+element+%2B+REACT&sxsrf=ALiCzsZEX5ug1DFqZJTELkCSnP_HsPI8Bg%3A1652816693427&ei=NfuDYpriGbnMwbkP18WGwAg&ved=0ahUKEwja0I__pef3AhU5ZjABHdeiAYgQ4dUDCA4&oq=Extending+a+custom+element+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAxKBAhBGABKBAhGGABQAFgAYABoAHABeACAAQCIAQCSAQCYAQA&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  6. Update Your React Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F457236204975762&sa=D&sntz=1&usg=AFQjCNGoChMQl23hRQzEPeQKTL3I9SXb3g) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  6. Polymer methods
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Polymer+methods+%2B+REACT) | [DOC](https://www.google.com/search?q=Polymer+methods+%2B+REACT&sxsrf=ALiCzsZtuG0yjLcr7lXqVZFx6BVMECd1yA%3A1652816765447&ei=ffuDYqGCG8WPwbkP_fy-0Aw&ved=0ahUKEwjhtLuhpuf3AhXFRzABHX2-D8oQ4dUDCA4&uact=5&oq=Polymer+methods+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAM6BwgAEEcQsANKBAhBGABKBAhGGABQ-ARY-ARg6xNoAXABeACAAWuIAWuSAQMwLjGYAQCgAQKgAQHIAQjAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  7. Build Complex React Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2412496265679490&sa=D&sntz=1&usg=AFQjCNEIBoAXWlSM_O5T2Pnev358U4LXlA) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  7. Asynchronous task execution
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Asynchronous+task+execution+%2B+REACT+) | [DOC](https://www.google.com/search?q=Asynchronous+task+execution+%2B+REACT&sxsrf=ALiCzsagIX8mkRtM29VDC7nl77UzsIUSEQ%3A1652816585347&ei=yfqDYo_1FK-ZwbkPmIy_-AI&ved=0ahUKEwjP_crLpef3AhWvTDABHRjGDy8Q4dUDCA4&uact=5&oq=Asynchronous+task+execution+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EANKBAhBGABKBAhGGABQAFgAYJADaABwAXgAgAF5iAF5kgEDMC4xmAEAoAECoAEBwAEB&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  8. Test Your React Application with Jest
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://es.reactjs.org/docs/testing.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  8. Developing a digital clock
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Developing+a+digital+clock+%2B+REACT) | [DOC](https://www.google.com/search?q=Developing+a+digital+clock+%2B+REACT&sxsrf=ALiCzsZzXpqdAyX6QQfcriP1cFssbsboLA%3A1652816616360&ei=6PqDYo3DFdKlwbkPs9ORuAY&ved=0ahUKEwiN16_apef3AhXSUjABHbNpBGcQ4dUDCA4&uact=5&oq=Developing+a+digital+clock+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EANKBAhBGABKBAhGGABQAFiZBWDHCGgAcAF4AIABgQGIAfIBkgEDMC4ymAEAoAECoAEBwAEB&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  9. Supercharge Your React Architecture with Flux
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2163007813994366&sa=D&sntz=1&usg=AFQjCNGU4HQoBWQoV2IyOQ_Jzsl8OOF1mw) | [VIDEO](https://www.youtube.com/results?search_query=Supercharge+Your+React+Architecture+with+Flux) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  9. Working with Yeoman
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Working+with+Yeoman+%2B+REACT) | [DOC](https://www.google.com/search?q=Working+with+Yeoman+%2B+REACT&sxsrf=ALiCzsZTyo0osxVt7hcfBCRT_hSSEBajYg%3A1652816664080&ei=GPuDYoDMBJTfwbkPts68MA&ved=0ahUKEwiAuJDxpef3AhWUbzABHTYnDwYQ4dUDCA4&uact=5&oq=Working+with+Yeoman+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EANKBAhBGABKBAhGGABQAFgAYK4KaABwAXgAgAFwiAFwkgEDMC4xmAEAoAECoAEBwAEB&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  10. Prepare Your React Application for Painless Maintenance with Flux
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://reactjs.org/blog/2014/05/06/flux.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  10. Preparing for production using vulcanize
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Preparing+for+production+using+vulcanize+%2B+REACT) | [DOC](https://www.google.com/search?q=Preparing+for+production+using+vulcanize+%2B+REACT&sxsrf=ALiCzsZEX5ug1DFqZJTELkCSnP_HsPI8Bg%3A1652816693427&ei=NfuDYpriGbnMwbkP18WGwAg&ved=0ahUKEwja0I__pef3AhU5ZjABHdeiAYgQ4dUDCA4&uact=5&oq=Preparing+for+production+using+vulcanize+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAM6BwgAEEcQsANKBAhBGABKBAhGGABQmwRYmwRg5QdoAXABeACAAW6IAW6SAQMwLjGYAQCgAQKgAQHIAQjAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
 
 
