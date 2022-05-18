@@ -1,41 +1,35 @@
-## [EBOOK ORIGINAL](https://docs.google.com/spreadsheets/d/1Nbzja7zC8V90erXDl67irWyKUDWghHlloZbpahtUFJo/edit#gid=489800605)
+## [EBOOK ORIGINAL](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2626935794100582&sa=D&sntz=1&usg=AOvVaw2xKjbsalQmky8XD5EmGSHk)
 
 ![]()
 
 
-[EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F454483518576560&sa=D&sntz=1&usg=AFQjCNFkxTsCzHtFrEmB40rTlO6jQwTOyw)     [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F464414187599888&sa=D&sntz=1&usg=AFQjCNEGLsGioU1qPMSutjAg6OG0OpFdEA)      [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1767656766701626&sa=D&sntz=1&usg=AFQjCNGdKpnf2yyociMi0hTAyOFtKOSXMA)
 
- >###  1. Installing Powerful Tools for Your Project
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2162332274074036&sa=D&sntz=1&usg=AFQjCNE0JpLsznl6vx8egBH-jHjIlEOozw) | [VIDEO](https://www.youtube.com/results?search_query=Installing+Powerful+Tools+for+Your+Project+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-
+ >###  1. What is Bosonic?
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=What+is+Bosonic%3F+%2B+REACT) | [DOC](https://www.google.com/search?q=What+is+Bosonic%3F+%2B+REACT&sxsrf=ALiCzsae5_fIxBqeh6Jx9YR9oLBLGZFNRg%3A1652816968884&ei=SPyDYpfRNYqJwbkP8smy8A4&ved=0ahUKEwiXlbyCp-f3AhWKRDABHfKkDO4Q4dUDCA4&uact=5&oq=What+is+Bosonic%3F+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAM6BwgAEEcQsANKBAhBGABKBAhGGABQ7wpY7wpg8hJoAXABeACAAXCIAXCSAQMwLjGYAQCgAQKgAQHIAQjAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
 
- >###  2. Create Your First React Element
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1192315014491585&sa=D&sntz=1&usg=AFQjCNFJ-0mpYZn8txdXzsWMzfamJ7Mepg) | [VIDEO](https://www.youtube.com/results?search_query=Create+Your+First+React+Element+%2B+react) | [DOC](https://es.reactjs.org/docs/dom-elements.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  2. Browser support
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Browser+support+%2B+REACT+) | [DOC](https://www.google.com/search?q=Browser+support+%2B+REACT&sxsrf=ALiCzsao0niOqjEMwmNFc-gEbUKNWj9hvw%3A1652816984801&ei=WPyDYs3LMN6TwbkPitCXIA&ved=0ahUKEwjN14eKp-f3AhXeSTABHQroBQQQ4dUDCA4&uact=5&oq=Browser+support+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAMyBggAEAcQHjIICAAQCBAHEB4yCAgAEAgQBxAeMgQIABAeMgYIABAIEB4yBggAEAgQHjIGCAAQCBAeMgYIABAIEB4yBggAEAgQHjIGCAAQCBAeSgQIQRgASgQIRhgAUABYAGD5CmgAcAF4AIABcogBcpIBAzAuMZgBAKABAqABAcABAQ&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  3. Create Your First React Component
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F666368860434067&sa=D&sntz=1&usg=AFQjCNHd0mRtkdoX-7NagX1EJp6LBNDe6g) | [VIDEO](https://es.reactjs.org/docs/components-and-props.html) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  3. Configuring Bosonic
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Configuring+Bosonic+%2B+REACT) | [DOC](https://www.google.com/search?q=Configuring+Bosonic+%2B+REACT&sxsrf=ALiCzsYvMELxaDJJ7HQ01zNBazndcwfYng%3A1652817001629&ei=afyDYrP7JeXrxgHHoLHwAw&ved=0ahUKEwjz04qSp-f3AhXltTEKHUdQDD4Q4dUDCA4&uact=5&oq=Configuring+Bosonic+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAM6BwgAEEcQsANKBAhBGABKBAhGGABQgg5Ygg5g3BNoAXABeACAAXyIAXySAQMwLjGYAQCgAQKgAQHIAQjAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  4. Make Your React Components Reactive
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F500900703966474&sa=D&sntz=1&usg=AFQjCNGTUYNMpwr55KHOmpDR5ahMZWlzRA) | [VIDEO](https://www.youtube.com/results?search_query=+React+Component+reactive+%2B+react) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  4. Bosonic packages
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Bosonic+packages+%2B+REACT) | [DOC](https://www.google.com/search?q=Bosonic+packages+%2B+REACT&sxsrf=ALiCzsYBFGlgP_tV9fuTkWvrUzYhJbW0JQ%3A1652817010252&ei=cvyDYrWED4eZwbkP3Y6DkA4&ved=0ahUKEwi1hZmWp-f3AhWHTDABHV3HAOIQ4dUDCA4&uact=5&oq=Bosonic+packages+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EANKBAhBGABKBAhGGABQAFgAYOkFaABwAXgAgAFviAFvkgEDMC4xmAEAoAECoAEBwAEB&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  5. Use Your React Components with Another Library
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F543782723136392&sa=D&sntz=1&usg=AFQjCNFOC4ypMqx0olYvj1E4a0ksUDAnGA) | [VIDEO](https://www.youtube.com/results?search_query=Components+with+Another+Library+%2B+react) | [DOC](https://reactjs.org/docs/integrating-with-other-libraries.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  5. Built-in elements
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Built-in+elements+%2B+REACT) | [DOC](https://www.google.com/search?q=Built-in+elements+%2B+REACT&sxsrf=ALiCzsZStLxpEtPeg8OLihvgWIVb0XXErQ%3A1652817036644&ei=jPyDYqjzJo6ZwbkP0subqAo&ved=0ahUKEwio6eOip-f3AhWOTDABHdLlBqUQ4dUDCA4&uact=5&oq=Built-in+elements+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAMyBggAEAgQHkoECEEYAEoECEYYAFAAWABgjwRoAHABeACAAXOIAXOSAQMwLjGYAQCgAQKgAQHAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  6. Update Your React Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F457236204975762&sa=D&sntz=1&usg=AFQjCNGoChMQl23hRQzEPeQKTL3I9SXb3g) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  6. Developing custom component
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Developing+custom+component+%2B+REACT) | [DOC](https://www.google.com/search?q=Developing+custom+component+%2B+REACT&sxsrf=ALiCzsZpFGWh3-HSeFK4rYUKjNE6uqArOw%3A1652811283347&ei=E-aDYpzpFN3IwbkPj4eZmAw&ved=0ahUKEwjcvrLrkef3AhVdZDABHY9DBsMQ4dUDCA4&uact=5&oq=Developing+custom+component+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EAM6BAghEApKBAhBGABKBAhGGABQAFjpAmCGCWgAcAF4AIABfYgB5gGSAQMwLjKYAQCgAQKgAQHAAQE&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
- >###  7. Build Complex React Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2412496265679490&sa=D&sntz=1&usg=AFQjCNEIBoAXWlSM_O5T2Pnev358U4LXlA) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  8. Test Your React Application with Jest
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://es.reactjs.org/docs/testing.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  9. Supercharge Your React Architecture with Flux
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2163007813994366&sa=D&sntz=1&usg=AFQjCNGU4HQoBWQoV2IyOQ_Jzsl8OOF1mw) | [VIDEO](https://www.youtube.com/results?search_query=Supercharge+Your+React+Architecture+with+Flux) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
-***
- >###  10. Prepare Your React Application for Painless Maintenance with Flux
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://reactjs.org/blog/2014/05/06/flux.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+
+ >###  7. Bosonic lifecycle
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Bosonic+lifecycle+%2B+REACT) | [DOC](https://www.google.com/search?q=Bosonic+lifecycle+%2B+REACT&sxsrf=ALiCzsYmTX_KAV-GSrez3bFdKasBS3JAsw%3A1652811301204&ei=JeaDYu6FDJSQwbkP4Iac0As&ved=0ahUKEwiurPTzkef3AhUUSDABHWADB7oQ4dUDCA4&uact=5&oq=Bosonic+lifecycle+%2B+REACT&gs_lcp=Cgdnd3Mtd2l6EANKBAhBGABKBAhGGABQAFiJBGDGB2gAcAF4AIABhAGIAfwBkgEDMC4ymAEAoAECoAEBwAEB&sclient=gws-wiz) | REPOSITORY | MARKETPLACE
 ***
 
 
